@@ -3,4 +3,5 @@
 学习交流、意见反馈，请加入QQ群：1034884107			
 
 提交申请地址：https://github.com/jisuanjihongming/waizaowang/issues
+
 已经新增了一条issue，大家可以按照上面的格式模板填写，会尽快处理提交的申请。
